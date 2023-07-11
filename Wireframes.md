@@ -1,0 +1,8 @@
+## Login/Signup
+![Screenshot 2023-07-11 123223](https://github.com/kwoncalvin/Nintendo-Clone/assets/122849162/acd37ed5-653e-4767-8d08-9588c339d413)
+## Landing Page
+![Screenshot 2023-07-11 123427](https://github.com/kwoncalvin/Nintendo-Clone/assets/122849162/b8935546-69b9-4330-80b2-2bd059d5d099)
+## Shopping Cart
+![Screenshot 2023-07-11 123932](https://github.com/kwoncalvin/Nintendo-Clone/assets/122849162/4d39a136-dec0-4ac5-9a7b-9ea5106e152c)
+## Product Page
+![Screenshot 2023-07-11 124048](https://github.com/kwoncalvin/Nintendo-Clone/assets/122849162/bab0dd8f-51db-40ec-acfd-41b61722f82c)
