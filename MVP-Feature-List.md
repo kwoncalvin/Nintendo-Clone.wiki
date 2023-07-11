@@ -34,4 +34,4 @@ Nintendo is a e-commerce website where users can buy Nintendo related items.
 * When submitting a post, logged in users can upload image files of approved file extensions.
 
 ## 8. Search
-* Logged in users can search other user's profiles and view them.
+* Logged in users can search and narrow down products.
