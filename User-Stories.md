@@ -83,6 +83,8 @@
     * These tiles will have a preview image, product name, star rating, and price.
 
 
+## Cart
+
 ### Viewing cart
 
 * A logged in user can open the cart located at the top right in the nav bar from any page
