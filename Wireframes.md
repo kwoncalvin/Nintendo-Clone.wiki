@@ -11,3 +11,5 @@
 ![Screenshot 2023-07-11 124048](https://github.com/kwoncalvin/Nintendo-Clone/assets/122849162/bab0dd8f-51db-40ec-acfd-41b61722f82c)
 ## Product Form Page
 ![Untitled](https://github.com/kwoncalvin/Nintendo-Clone/assets/122849162/6ce8cdc8-ad7a-43a7-a85e-3ac3db2ca954)
+
+https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.0/c_scale,w_1200/ncom/software/switch/70010000063714/276a412988e07c4d55a2996c6d38abb408b464413b2dfeb44d2aa460b9f622e1
