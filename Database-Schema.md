@@ -1,1 +1,1 @@
-![Untitled](https://github.com/kwoncalvin/Nintendo-Clone/assets/122849162/df13ce9d-3b77-4a4f-b925-0ddbb4bcd251)
+![Untitled (1)](https://github.com/kwoncalvin/Nintendo-Clone/assets/122849162/1097169a-6a34-45b8-b65e-e7cab51f9224)
