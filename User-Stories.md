@@ -94,3 +94,14 @@
     * Shipping details
     * Payment details
   * When complete, a page appears notifying user of successful checkout. 
+
+### Updating cart
+
+* A logged in user in the cart can:
+  * Adjust quantities of items as desired next to each product listed
+
+### Deleting from cart
+
+* A logged in user in the cart can:
+  * Remove products as desired next to each product listed
+  * Reset their cart completely using an 'Empty Cart' button.
