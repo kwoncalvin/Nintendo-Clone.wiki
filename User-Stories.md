@@ -107,5 +107,4 @@
 * A logged in user in the cart can:
   * Remove products as desired next to each product listed
   * Reset their cart completely using an 'Empty Cart' button.
-![image](https://github.com/kwoncalvin/Nintendo-Clone/assets/122849162/86faa210-92fe-439b-93e0-791ef6675381)
 
