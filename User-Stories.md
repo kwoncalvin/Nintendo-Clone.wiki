@@ -80,18 +80,17 @@
     * On the top right corner, the shopping cart button that displays current order items in a side panel.
   * A category filter bar that shows products in that category
   * Underneath, there is a list of all products organized in tiles so that I can quickly glance at many different options
-    * These tiles will have a preview image, product name, star rating, and price range
+    * These tiles will have a preview image, product name, star rating, and price.
 
 
 ### Viewing cart
 
 * A logged in user can open the cart located at the top right in the nav bar from any page
-  * This shows:
+  * This shows `/cart`:
     * Checkout button with total price
     * List of items with their quantity and price
-* After clicking checkout, redirect to `/user/checkout` to add:
-    * User info
+    * Ability to change quantity of items or remove items completely before checkout.
+  * Clicking checkout button leads to * After clicking checkout, redirect to adding:
     * Shipping details
     * Payment details
-    * Checkout button to complete order
   * When complete, a page appears notifying user of successful checkout. 
